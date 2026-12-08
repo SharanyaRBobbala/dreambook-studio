@@ -1,0 +1,134 @@
+[
+{
+"id": "sun",
+"name": "Sun",
+"viewBox": "0 0 64 64",
+"svg": "<g stroke=\"#ffb400\" stroke-width=\"4\" stroke-linecap=\"round\"><line x1=\"54.0\" y1=\"32.0\" x2=\"61.0\" y2=\"32.0\"/><line x1=\"47.6\" y1=\"47.6\" x2=\"52.5\" y2=\"52.5\"/><line x1=\"32.0\" y1=\"54.0\" x2=\"32.0\" y2=\"61.0\"/><line x1=\"16.4\" y1=\"47.6\" x2=\"11.5\" y2=\"52.5\"/><line x1=\"10.0\" y1=\"32.0\" x2=\"3.0\" y2=\"32.0\"/><line x1=\"16.4\" y1=\"16.4\" x2=\"11.5\" y2=\"11.5\"/><line x1=\"32.0\" y1=\"10.0\" x2=\"32.0\" y2=\"3.0\"/><line x1=\"47.6\" y1=\"16.4\" x2=\"52.5\" y2=\"11.5\"/></g><circle cx=\"32\" cy=\"32\" r=\"17\" fill=\"#ffd23f\"/><circle cx=\"22\" cy=\"36\" r=\"3\" fill=\"#ff8fb8\" opacity=\".8\"/><circle cx=\"42\" cy=\"36\" r=\"3\" fill=\"#ff8fb8\" opacity=\".8\"/><circle cx=\"26\" cy=\"30\" r=\"2\" fill=\"#5a2a00\"/><circle cx=\"38\" cy=\"30\" r=\"2\" fill=\"#5a2a00\"/><path d=\"M27 36q5 5 10 0\" stroke=\"#5a2a00\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/>",
+"anim": "spin",
+"messages": [
+"Rise and shine, sunshine!",
+"You light up every room.",
+"Soak up the sun, {n}!"
+]
+},
+{
+"id": "cloud",
+"name": "Cloud",
+"viewBox": "0 0 64 40",
+"svg": "<path d=\"M14 36a10 10 0 0 1 0-20 14 14 0 0 1 26-4 11 11 0 0 1 12 12 6 6 0 0 1 0 12Z\" fill=\"#fff\" stroke=\"#f6b6d7\" stroke-width=\"2\"/>",
+"anim": "wiggle",
+"messages": [
+"Even cloudy days pass.",
+"Take a deep breath... and go.",
+"Float through it, you've got this."
+]
+},
+{
+"id": "sunflower",
+"name": "Sunflower",
+"viewBox": "0 0 64 84",
+"svg": "<path d=\"M32 40v42\" stroke=\"#3f9e4a\" stroke-width=\"4\"/><path d=\"M32 66c-10-2-15-8-15-14 8 0 14 6 15 14Z\" fill=\"#6cc36c\"/><path d=\"M32 58c10-2 15-8 15-14-8 0-14 6-15 14Z\" fill=\"#6cc36c\"/><g fill=\"#ffcc1f\" stroke=\"#f0a800\" stroke-width=\"1\"><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(0 32 25)\"/><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(40 32 25)\"/><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(80 32 25)\"/><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(120 32 25)\"/><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(160 32 25)\"/><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(200 32 25)\"/><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(240 32 25)\"/><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(280 32 25)\"/><ellipse cx=\"32\" cy=\"12\" rx=\"6\" ry=\"12\" transform=\"rotate(320 32 25)\"/></g><circle cx=\"32\" cy=\"25\" r=\"10\" fill=\"#7a4a1d\"/><g fill=\"#5a3311\"><circle cx=\"29\" cy=\"22\" r=\"1.5\"/><circle cx=\"35\" cy=\"23\" r=\"1.5\"/><circle cx=\"31\" cy=\"28\" r=\"1.5\"/><circle cx=\"36\" cy=\"29\" r=\"1.5\"/></g>",
+"anim": "sway",
+"messages": [
+"Turn toward the light.",
+"Grow at your own pace.",
+"Stand tall, sunflower!"
+]
+},
+{
+"id": "tulip",
+"name": "Pink tulip",
+"viewBox": "0 0 64 84",
+"svg": "<path d=\"M32 36v46\" stroke=\"#3f9e4a\" stroke-width=\"4\"/><path d=\"M32 76c-12-4-17-16-15-28 8 6 13 15 15 28Z\" fill=\"#6cc36c\"/><path d=\"M32 76c12-4 17-16 15-28-8 6-13 15-15 28Z\" fill=\"#5bb35b\"/><path d=\"M17 10q1 26 15 28 14-2 15-28l-8 9-7-14-7 14Z\" fill=\"#ff5fa2\"/><path d=\"M25 20q1 12 7 16\" stroke=\"#ffb3d1\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>",
+"anim": "sway",
+"messages": [
+"Bloom where you are planted.",
+"Petal by petal, day by day.",
+"You're blossoming beautifully."
+]
+},
+{
+"id": "lily-purple",
+"name": "Purple lily",
+"viewBox": "0 0 64 84",
+"svg": "<path d=\"M32 34v48\" stroke=\"#3f9e4a\" stroke-width=\"4\"/><path d=\"M32 70c-11-3-16-12-15-22 8 5 13 12 15 22Z\" fill=\"#6cc36c\"/><g fill=\"#e6d4ff\" stroke=\"#a77bd8\" stroke-width=\"1.5\"><path d=\"M32 30c-5-8-5-18 0-26 5 8 5 18 0 26Z\" transform=\"rotate(0 32 30)\"/><path d=\"M32 30c-5-8-5-18 0-26 5 8 5 18 0 26Z\" transform=\"rotate(60 32 30)\"/><path d=\"M32 30c-5-8-5-18 0-26 5 8 5 18 0 26Z\" transform=\"rotate(120 32 30)\"/><path d=\"M32 30c-5-8-5-18 0-26 5 8 5 18 0 26Z\" transform=\"rotate(180 32 30)\"/><path d=\"M32 30c-5-8-5-18 0-26 5 8 5 18 0 26Z\" transform=\"rotate(240 32 30)\"/><path d=\"M32 30c-5-8-5-18 0-26 5 8 5 18 0 26Z\" transform=\"rotate(300 32 30)\"/></g><g stroke=\"#8b5cf6\" stroke-width=\"2\" stroke-linecap=\"round\"><line x1=\"32\" y1=\"26\" x2=\"32\" y2=\"14\" transform=\"rotate(0 32 30)\"/><line x1=\"32\" y1=\"26\" x2=\"32\" y2=\"14\" transform=\"rotate(60 32 30)\"/><line x1=\"32\" y1=\"26\" x2=\"32\" y2=\"14\" transform=\"rotate(120 32 30)\"/><line x1=\"32\" y1=\"26\" x2=\"32\" y2=\"14\" transform=\"rotate(180 32 30)\"/><line x1=\"32\" y1=\"26\" x2=\"32\" y2=\"14\" transform=\"rotate(240 32 30)\"/><line x1=\"32\" y1=\"26\" x2=\"32\" y2=\"14\" transform=\"rotate(300 32 30)\"/></g><g fill=\"#ff9a3c\"><circle cx=\"28\" cy=\"24\" r=\"1.8\"/><circle cx=\"36\" cy=\"24\" r=\"1.8\"/><circle cx=\"32\" cy=\"21\" r=\"1.8\"/></g><circle cx=\"32\" cy=\"30\" r=\"3\" fill=\"#ffd23f\"/>",
+"anim": "sway",
+"messages": [
+"Soft and strong, just like you.",
+"Calm mind, bright future.",
+"Pure magic, that's you."
+]
+},
+{
+"id": "tulip-yellow",
+"name": "Yellow tulip",
+"viewBox": "0 0 64 84",
+"svg": "<path d=\"M32 36v46\" stroke=\"#3f9e4a\" stroke-width=\"4\"/><path d=\"M32 76c-12-4-17-16-15-28 8 6 13 15 15 28Z\" fill=\"#6cc36c\"/><path d=\"M32 76c12-4 17-16 15-28-8 6-13 15-15 28Z\" fill=\"#5bb35b\"/><path d=\"M17 10q1 26 15 28 14-2 15-28l-8 9-7-14-7 14Z\" fill=\"#ffd23f\"/><path d=\"M25 20q1 12 7 16\" stroke=\"#fff3a8\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>",
+"anim": "sway",
+"messages": [
+"Sunny thoughts only.",
+"Little steps, big blooms.",
+"Keep growing, {n}!"
+]
+},
+{
+"id": "coffee",
+"name": "Latte",
+"viewBox": "0 0 64 64",
+"svg": "<g stroke=\"#d9a3c0\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M24 20c-4-4 4-7 0-12\"/><path d=\"M33 20c-4-4 4-7 0-12\"/></g><ellipse cx=\"30\" cy=\"58\" rx=\"24\" ry=\"4\" fill=\"#ffc4dd\"/><path d=\"M46 30a7 7 0 0 1 0 14\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\"/><path d=\"M46 30a7 7 0 0 1 0 14\" stroke=\"#e8a0c4\" stroke-width=\"2\" fill=\"none\"/><path d=\"M12 26h34v14a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14Z\" fill=\"#fff\" stroke=\"#e8a0c4\" stroke-width=\"2\"/><ellipse cx=\"29\" cy=\"26\" rx=\"17\" ry=\"4\" fill=\"#b07a52\"/><path d=\"M29 29c-4-3-5-5-3-6s3 1 3 1 1-2 3-1-1 3-3 6Z\" fill=\"#fff\"/><path d=\"M24 40l3 3 5-5\" stroke=\"#ff5fa2\" stroke-width=\"2\" fill=\"none\" opacity=\"0\"/><circle cx=\"29\" cy=\"42\" r=\"3\" fill=\"#ff8fc0\"/>",
+"anim": "shake",
+"messages": [
+"Sip, smile, slay.",
+"Coffee first, then conquer.",
+"Brewing big dreams today!"
+]
+},
+{
+"id": "boba",
+"name": "Boba tea",
+"viewBox": "0 0 64 84",
+"svg": "<path d=\"M38 0l-8 62\" stroke=\"#ff5fa2\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 26h32l-4 52a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4Z\" fill=\"#f6d2b4\" stroke=\"#e8a0c4\" stroke-width=\"2\"/><path d=\"M14 26a18 12 0 0 1 36 0Z\" fill=\"rgba(255,255,255,.75)\" stroke=\"#e8a0c4\" stroke-width=\"2\"/><rect x=\"13\" y=\"25\" width=\"38\" height=\"5\" rx=\"2.5\" fill=\"#ff8fc0\"/><g fill=\"#3d2014\"><circle cx=\"25\" cy=\"74\" r=\"3.4\"/><circle cx=\"32\" cy=\"76\" r=\"3.4\"/><circle cx=\"39\" cy=\"73\" r=\"3.4\"/><circle cx=\"28\" cy=\"68\" r=\"3.4\"/><circle cx=\"36\" cy=\"67\" r=\"3.4\"/></g><path d=\"M26 46c-2-2-3-3-2-4s2 0 2 0 1-1 2 0-0 2-2 4Z\" fill=\"#ff5fa2\" transform=\"scale(1.6) translate(-10 -17)\"/>",
+"anim": "bounce",
+"messages": [
+"Treat yourself, you earned it!",
+"Life is sweet, so are you.",
+"Pearls of wisdom: keep going!"
+]
+},
+{
+"id": "girl",
+"name": "Girl with long hair",
+"viewBox": "0 0 80 100",
+"svg": "<path d=\"M16 42c-6 32-3 52 2 58h44c5-6 8-26 2-58-3-18-14-28-24-28S19 24 16 42Z\" fill=\"#17121f\"/><path d=\"M20 100c2-18 10-26 20-26s18 8 20 26Z\" fill=\"#ff5fa2\"/><rect x=\"35\" y=\"54\" width=\"10\" height=\"14\" rx=\"4\" fill=\"#f5c9ae\"/><circle cx=\"40\" cy=\"42\" r=\"16\" fill=\"#ffdcc6\"/><path d=\"M23 40c1-14 9-19 17-19s16 5 17 19c-5-7-11-10-17-10s-12 3-17 10Z\" fill=\"#17121f\"/><path d=\"M33 24q-6 2-8 8\" stroke=\"#6e5c8f\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M24 38c-3 20-2 40-8 58 7-1 12-12 12-24 0-12-2-22-4-34Z\" fill=\"#241c30\"/><path d=\"M56 38c3 20 2 40 8 58-7-1-12-12-12-24 0-12 2-22 4-34Z\" fill=\"#241c30\"/><circle cx=\"34\" cy=\"43\" r=\"2\" fill=\"#3d1a10\"/><circle cx=\"46\" cy=\"43\" r=\"2\" fill=\"#3d1a10\"/><circle cx=\"30\" cy=\"48\" r=\"3\" fill=\"#ff9fc2\" opacity=\".7\"/><circle cx=\"50\" cy=\"48\" r=\"3\" fill=\"#ff9fc2\" opacity=\".7\"/><path d=\"M36 50q4 4 8 0\" stroke=\"#d1406f\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#ff5fa2\"><path d=\"M54 22l-9-5v10Z\"/><path d=\"M54 22l9-5v10Z\"/><circle cx=\"54\" cy=\"22\" r=\"3\"/></g><path d=\"M34 82h12\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".6\"/>",
+"anim": "jump",
+"messages": [
+"Hi {n}! Let's crush today!",
+"Main character energy!",
+"I'm so proud of you."
+]
+},
+{
+"id": "skincare",
+"name": "Skincare",
+"viewBox": "0 0 64 84",
+"svg": "<path d=\"M14 16h14v6H14Z\" fill=\"#fff\" stroke=\"#e8a0c4\" stroke-width=\"1.5\"/><path d=\"M28 17h9v3h-9Z\" fill=\"#fff\" stroke=\"#e8a0c4\" stroke-width=\"1.5\"/><rect x=\"17\" y=\"22\" width=\"8\" height=\"8\" fill=\"#fff\" stroke=\"#e8a0c4\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"30\" width=\"22\" height=\"48\" rx=\"6\" fill=\"#ffc4dd\" stroke=\"#e8a0c4\" stroke-width=\"2\"/><rect x=\"14\" y=\"44\" width=\"14\" height=\"18\" rx=\"3\" fill=\"#fff\"/><path d=\"M50 88C20 66 6 50 6 32 6 18 17 8 30 8c9 0 16 5 20 12 4-7 11-12 20-12 13 0 24 10 24 24 0 18-14 34-44 56Z\" fill=\"#ff5fa2\" transform=\"translate(16 48) scale(0.1)\"/><rect x=\"34\" y=\"54\" width=\"24\" height=\"24\" rx=\"6\" fill=\"#e2cfff\" stroke=\"#c4a5f0\" stroke-width=\"2\"/><rect x=\"32\" y=\"47\" width=\"28\" height=\"9\" rx=\"3\" fill=\"#fff\" stroke=\"#c4a5f0\" stroke-width=\"2\"/>",
+"anim": "bounce",
+"messages": [
+"Glow up loading...",
+"Hydrate and glow!",
+"Self-care is not selfish."
+]
+},
+{
+"id": "bracelet",
+"name": "Bead bracelet",
+"viewBox": "0 0 64 64",
+"svg": "<circle cx=\"32.0\" cy=\"10.0\" r=\"5\" fill=\"#ff5fa2\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"39.7\" cy=\"11.5\" r=\"5\" fill=\"#fff\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"46.1\" cy=\"15.9\" r=\"5\" fill=\"#c9a7ff\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"50.5\" cy=\"22.3\" r=\"5\" fill=\"#ffd23f\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"52.0\" cy=\"30.0\" r=\"5\" fill=\"#ff9fca\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"50.5\" cy=\"37.7\" r=\"5\" fill=\"#fff\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"46.1\" cy=\"44.1\" r=\"5\" fill=\"#9fd8ff\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"39.7\" cy=\"48.5\" r=\"5\" fill=\"#ff5fa2\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"32.0\" cy=\"50.0\" r=\"5\" fill=\"#fff\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"24.3\" cy=\"48.5\" r=\"5\" fill=\"#c9a7ff\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"17.9\" cy=\"44.1\" r=\"5\" fill=\"#ffd23f\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"13.5\" cy=\"37.7\" r=\"5\" fill=\"#ff9fca\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"12.0\" cy=\"30.0\" r=\"5\" fill=\"#fff\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"13.5\" cy=\"22.3\" r=\"5\" fill=\"#9fd8ff\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"17.9\" cy=\"15.9\" r=\"5\" fill=\"#ff5fa2\" stroke=\"#e0218a\" stroke-width=\"1\"/><circle cx=\"24.3\" cy=\"11.5\" r=\"5\" fill=\"#fff\" stroke=\"#e0218a\" stroke-width=\"1\"/><path d=\"M32 50v5\" stroke=\"#d4a017\" stroke-width=\"2\"/><path d=\"M50 88C20 66 6 50 6 32 6 18 17 8 30 8c9 0 16 5 20 12 4-7 11-12 20-12 13 0 24 10 24 24 0 18-14 34-44 56Z\" fill=\"#ffd23f\" transform=\"translate(25 54) scale(0.14)\"/>",
+"anim": "spin",
+"messages": [
+"Stack your wins like beads.",
+"Every bead is a good day.",
+"Wear your wins proudly!"
+]
+}
+]
