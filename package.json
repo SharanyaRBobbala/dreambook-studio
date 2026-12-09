@@ -1,4 +1,5 @@
 {
+  "engines": { "node": "22.x" },
   "name": "journal-maker",
   "version": "0.1.0",
   "private": true,
